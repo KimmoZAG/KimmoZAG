@@ -5,13 +5,9 @@ M.S. student in Computer Science at Huazhong University of Science and Technolog
 
 [Portfolio](https://kimmozag.github.io/Intro4kimmo/) · [Publications](https://kimmozag.github.io/Intro4kimmo/#research) · [Contact](https://kimmozag.github.io/Intro4kimmo/#contact)
 
-## Tencent internship · Data infrastructure
+## Tencent internship · Data Transfer System
 
-Worked on data preparation, cross-region transfer, and cache prewarming for compute workloads.
-
-- Cut per-batch synchronization time by about 91% in a TB-scale workload.
-- Estimated about 9% less duplicate traffic from a PB-scale transfer sample.
-- Improved the cache hit rate by about 16% and end-to-end speed by about 12%.
+**May–Oct 2026.** Worked on batch file synchronization, cross-region transfers, and cache prewarming to improve data preparation for compute jobs.
 
 [View the internship](https://kimmozag.github.io/Intro4kimmo/#projects)
 
