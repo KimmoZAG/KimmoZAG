@@ -1,52 +1,34 @@
 # Kimmo Zhang · 张睿诚
 
-**LLM systems & AI infrastructure** · Computer Science M.S. student at HUST
+**LLM systems & data infrastructure**<br>
+M.S. student in Computer Science at Huazhong University of Science and Technology.
 
-Agent memory · Inference orchestration · KV cache infrastructure
+[Portfolio](https://kimmozag.github.io/Intro4kimmo/) · [Publications](https://kimmozag.github.io/Intro4kimmo/#research) · [Contact](https://kimmozag.github.io/Intro4kimmo/#contact)
 
-[Portfolio](https://kimmozag.github.io/Intro4kimmo/#projects) · [Publications](https://kimmozag.github.io/Intro4kimmo/#research) · [Contact](https://kimmozag.github.io/Intro4kimmo/#contact)
+## Tencent internship · Data infrastructure
 
-## Selected work
+Worked on data preparation, cross-region transfer, and cache prewarming for compute workloads.
 
-<details open>
-<summary><strong>NeuroMem</strong> · Streaming memory benchmark · ICML 2026, first author</summary>
+- Cut per-batch synchronization time by about 91% in a TB-scale workload.
+- Estimated about 9% less duplicate traffic from a PB-scale transfer sample.
+- Improved the cache hit rate by about 16% and end-to-end speed by about 12%.
 
-Built a benchmark that interleaves writes and retrievals to measure how external LLM memory behaves as new information arrives.
+[View the internship](https://kimmozag.github.io/Intro4kimmo/#projects)
 
-[Paper](https://proceedings.mlr.press/v306/zhang26cw.html) · [Run the benchmark](https://github.com/RIDE-Lab/neuromem-bench#getting-started)
+## Selected projects and research
 
-</details>
+**NeuroMem** · Streaming memory benchmark · ICML 2026, first author<br>
+Built a benchmark that interleaves writes and retrievals to evaluate external LLM memory as new information arrives.<br>
+[Paper](https://proceedings.mlr.press/v306/zhang26cw.html) · [Benchmark](https://github.com/RIDE-Lab/neuromem-bench)
 
-<details>
-<summary><strong>SAGE</strong> · Dataflow orchestration · ICML 2026, co-author</summary>
+**SAGE** · LLM workflow orchestration · ICML 2026, co-author<br>
+Designed the DataStream API and helped build a shared service pool for reusable agent operators and workflows.<br>
+[Paper](https://proceedings.mlr.press/v306/liu26co.html) · [Repository](https://github.com/RIDE-Lab/SAGE)
 
-Designed the DataStream API for composing LLM workflows and integrated NeuroMem as a backend for memory services.
+**vLLM-HUST** · LLM inference on Ascend<br>
+Implemented KV cache-aware replica routing and utility-based KV cache eviction for preemption. With Llama-3.1-8B-Instruct and Poisson arrivals of ShareGPT requests, P95 time to first token fell from 6.77 s to 0.63 s versus the original vLLM scheduler.<br>
+[Project](https://vllm-hust.sage.org.ai/) · [Repository](https://github.com/vLLM-HUST/vllm-hust)
 
-[Paper](https://proceedings.mlr.press/v306/liu26co.html) · [Repository](https://github.com/RIDE-Lab/SAGE) · [Memory integration PR](https://github.com/RIDE-Lab/SAGE/pull/1276)
-
-</details>
-
-<details>
-<summary><strong>Data infrastructure internship</strong></summary>
-
-Worked on infrastructure performance and observability during a Tencent internship.
-
-</details>
-
-<details>
-<summary><strong>vLLM-HUST</strong> · LLM inference on Ascend</summary>
-
-Worked on model loading and deployment tooling for LLM inference on Ascend hardware.
-
-[Repository](https://github.com/vLLM-HUST/vllm-hust)
-
-</details>
-
-<details>
-<summary><strong>CANDOR-Bench</strong> · Streaming vector search · SIGMOD 2026</summary>
-
-Contributed to research on continuous approximate nearest-neighbor search over evolving vector streams.
-
-[Paper](https://doi.org/10.1145/3786630) · [Benchmark code](https://github.com/DataSysResearch/CANDOR-Bench)
-
-</details>
+**CANDOR-Bench** · Continuous approximate nearest-neighbor search · SIGMOD 2026, third author<br>
+Contributed to a benchmark for vector search over evolving data streams.<br>
+[Paper](https://doi.org/10.1145/3786630) · [Benchmark](https://github.com/CGCL-codes/CANDOR-Bench)
